@@ -39,8 +39,6 @@
 
 **Nghiệp vụ sư phạm**
 
-- Nghiệp vụ tư vấn tâm lý học đường  
-[HCMUSH - Đại học Khoa học Xã hội và Nhân văn](https://daotaonhanluc.hcmussh.edu.vn/danh-muc-khoa-hoc/tam-ly-hoc-duong/)
 - Nghiệp vụ giảng dạy cho giảng viên  
 [HCMUSH - Đại học Khoa học Xã hội và Nhân văn](https://daotaonganhan.hcmussh.edu.vn/khoa-giao-duc/)
 
